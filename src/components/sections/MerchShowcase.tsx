@@ -481,11 +481,7 @@ export function MerchShowcase() {
             ref={subCopyRef}
             className="mt-1 sm:mt-1.5 font-editorial text-xs sm:text-lg md:text-xl leading-[1.3] sm:leading-snug tracking-[-0.02em] text-[#F2F4F8]/90 drop-shadow-[0_2px_12px_rgba(0,0,0,0.95)] will-change-[opacity]"
           >
-            <span className="block sm:inline">{MERCH_DROP.title}</span>
-            <span aria-hidden="true" className="hidden sm:inline">
-              {" "}
-              —{" "}
-            </span>
+            <span className="block sm:inline">{MERCH_DROP.title} </span>
             <span className="block sm:inline text-[#F2F4F8]/80 sm:text-[#F2F4F8]/90">
               {MERCH_DROP.availability}
             </span>

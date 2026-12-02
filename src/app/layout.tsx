@@ -35,12 +35,12 @@ const oskon = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL("http://localhost:3000"),
-  title: "BeverlyLine — Why You So",
+  title: "BeverlyLine",
   description:
-    "Official website of BeverlyLine. Stream Why You So on Spotify, watch Wasting Time, and explore upcoming concert dates and merch.",
+    "Official website of BeverlyLine.",
   openGraph: {
-    title: "BeverlyLine — Why You So",
-    description: "Why You So is out now.",
+    title: "BeverlyLine",
+    description: "Official website of BeverlyLine.",
     images: ["/images/why-you-so-cover.jpg"],
     type: "website",
   },

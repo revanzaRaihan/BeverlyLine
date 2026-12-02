@@ -16,9 +16,9 @@ const CONCERT_DATA = {
   location: "PRPP Semarang",
   ticketsUrl: "https://soireedansante.com",
   posters: [
-    { src: "/images/band-concert.jpg", alt: "Soirée Dansante 2027 — 01" },
-    { src: "/images/band-concert2.jpg", alt: "Soirée Dansante 2027 — 02" },
-    { src: "/images/band-concert3.jpg", alt: "Soirée Dansante 2027 — 03" },
+    { src: "/images/band-concert.jpg", alt: "Soirée Dansante 2027 01" },
+    { src: "/images/band-concert2.jpg", alt: "Soirée Dansante 2027 02" },
+    { src: "/images/band-concert3.jpg", alt: "Soirée Dansante 2027 03" },
   ],
 };
 

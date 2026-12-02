@@ -275,7 +275,7 @@ export function BandBio() {
           <p className="font-editorial text-xs sm:text-base md:text-lg leading-[1.3] sm:leading-[1.32] text-[#F2F4F8]/90">
             Formed in June 2019 in Semarang by college friends playing campus
             events, BeverlyLine is an indie alternative-pop quintet blending
-            guitar-driven melodies with dreamy shoegaze—rising from the local
+            guitar-driven melodies with dreamy shoegaze, rising from the local
             scene to Bintang Muda Lokananta Vol. 2 finalists.
           </p>
         </div>
@@ -288,7 +288,7 @@ export function BandBio() {
           <p className="font-editorial text-xs sm:text-base md:text-lg leading-[1.3] sm:leading-[1.32] text-[#F2F4F8]/90">
             Combining Beverly and an upward Line to symbolize climbing from
             humble beginnings to the peak, capturing candid stories of youth
-            love and nostalgia—unfolding in reverse on As I Walk, Goodbye!
+            love and nostalgia, unfolding in reverse on As I Walk, Goodbye!
           </p>
         </div>
       </div>
